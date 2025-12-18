@@ -29,7 +29,7 @@ var url = 'http://localhost:' + port;
 /**
  * @type {Object}
  */
-const opn = require('opn');
+const open = require('open');
 
 console.log('Connecting to local server : http://localhost:3000...');
 /**
@@ -61,5 +61,5 @@ app.get('/', function (req, res) {
 
 app.listen(port);
 console.log('Connection successful !');
-console.log('Opening this link ' + url + ' in you Web Browser...');
-opn(url);
+console.log('Opening this link ' + url + ' in your Web Browser...');
+open(url);
