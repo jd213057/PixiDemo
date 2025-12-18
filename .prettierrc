@@ -7,7 +7,7 @@
 	"quoteProps": "consistent",
 	"printWidth": 80,
 	"jsxSingleQuote": true,
-	"jsxBracketSameLine": true,
+
 	"bracketSpacing": false,
 	"arrowParens": "always",
 	"proseWrap": "always",
